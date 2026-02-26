@@ -1,0 +1,11 @@
+{
+    "name": "git-jump",
+    "version": "1.0.0",
+    "type": "module",
+    "bin": {
+        "jump": "./jump.js"
+    },
+    "dependencies": {
+        "enquirer": "^2.4.1"
+    }
+}
